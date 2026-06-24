@@ -1,0 +1,14 @@
+Flickr8k_Dataset/
+Flickr8k_text/
+glove.6B.100.txt
+env/
+venv/
+__pycache__/
+*.pyc
+caption_model.h5
+features.pkl
+glove.6B.100d.txt
+*.h5
+*.pkl
+*.txt
+__pycache__/
